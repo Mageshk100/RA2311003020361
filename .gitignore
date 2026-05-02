@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.env
+/backend-assessment/
+/server.js
+/logger.js
+/package.json
+/package-lock.json
